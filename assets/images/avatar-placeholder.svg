@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder foto Mochamad Ariel Mulyadi</title>
+  <desc id="desc">Placeholder gelap dengan kontur dekoratif dan inisial MAM.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#321317"/>
+      <stop offset="1" stop-color="#120607"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="60%">
+      <stop offset="0" stop-color="#f0a899" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#f0a899" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <g fill="none" stroke="#f0a899" stroke-opacity=".32" stroke-width="3">
+    <path d="M-80 212C120 70 280 96 402 207s282 157 493 6"/>
+    <path d="M-110 302C102 129 284 155 426 281s282 181 505 7"/>
+    <path d="M-130 405C67 219 272 242 449 369s292 184 513-2"/>
+    <path d="M-126 515C91 318 302 342 477 471s264 167 489-20"/>
+    <path d="M-124 637C95 433 306 461 498 590s254 151 484-42"/>
+    <path d="M-118 767C109 566 323 600 513 715s242 139 474-56"/>
+    <path d="M-108 902C115 712 334 742 535 850s236 126 457-69"/>
+  </g>
+  <circle cx="400" cy="412" r="178" fill="#1d0a0c" fill-opacity=".68" stroke="#ff4b3a" stroke-opacity=".75" stroke-width="5"/>
+  <circle cx="400" cy="412" r="158" fill="none" stroke="#f0a899" stroke-opacity=".32" stroke-width="2"/>
+  <text x="400" y="455" text-anchor="middle" fill="#f5e9e6" font-family="Arial, sans-serif" font-size="128" font-weight="700" letter-spacing="8">MAM</text>
+  <text x="400" y="870" text-anchor="middle" fill="#f0a899" font-family="Arial, sans-serif" font-size="23" letter-spacing="8">PLACEHOLDER</text>
+</svg>
